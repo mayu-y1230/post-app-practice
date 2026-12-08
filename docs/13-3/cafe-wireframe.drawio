@@ -1,0 +1,88 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="nXj5dug2l6EH3glws9hr">
+    <mxGraphModel dx="1309" dy="1026" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="y6Xw1c55sstRIkJso27E-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="525" width="465" x="-184" y="-74" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="メニュー" vertex="1">
+          <mxGeometry height="49" width="421.5" x="-162.5" y="-45" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=14;" value="ブレンドコーヒー" vertex="1">
+          <mxGeometry height="78" width="426.75" x="-162.75" y="89" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ドリンク" vertex="1">
+          <mxGeometry height="23" width="124.75" x="-162.5" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="カートを見る" vertex="1">
+          <mxGeometry height="23" width="124.75" x="6.25" y="11" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="注文状況を見る" vertex="1">
+          <mxGeometry height="23" width="124.75" x="134.25" y="11" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-22" edge="1" parent="1" source="y6Xw1c55sstRIkJso27E-1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=-0.001;exitY=0.684;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1.001;entryY=0.686;entryDx=0;entryDy=0;entryPerimeter=0;" target="y6Xw1c55sstRIkJso27E-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="59" y="188" as="sourcePoint" />
+            <mxPoint x="109" y="138" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="フード" vertex="1">
+          <mxGeometry height="23" width="124.75" x="-164.87" y="313" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="400円" vertex="1">
+          <mxGeometry height="30" width="60" x="194" y="89" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=12;" value="深煎りの豆を、注文のたびに一杯ずつ淹れます" vertex="1">
+          <mxGeometry height="30" width="398" x="-150.75" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="個数" vertex="1">
+          <mxGeometry height="19.53" width="121.49" x="-10.120000000000005" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="カートに入れる" vertex="1">
+          <mxGeometry height="19.53" width="121.49" x="125.75999999999999" y="139" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=14;" value="カフェラテ" vertex="1">
+          <mxGeometry height="78" width="426.75" x="-162.5" y="174" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="450円" vertex="1">
+          <mxGeometry height="30" width="60" x="194.25" y="174" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=12;" value="ミルクをたっぷり合わせた、飲みやすい一杯です" vertex="1">
+          <mxGeometry height="30" width="398" x="-150.5" y="193" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="個数" vertex="1">
+          <mxGeometry height="19.53" width="121.49" x="-9.870000000000005" y="223" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="カートに入れる" vertex="1">
+          <mxGeometry height="19.53" width="121.49" x="126.00999999999999" y="224" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fontSize=14;" value="クロワッサン" vertex="1">
+          <mxGeometry height="78" width="426.75" x="-164.87" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="400円" vertex="1">
+          <mxGeometry height="30" width="60" x="191.88" y="344" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;fontSize=12;" value="朝に焼き上げた、バターの香るクロワッサンです" vertex="1">
+          <mxGeometry height="30" width="398" x="-152.87" y="363" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="個数" vertex="1">
+          <mxGeometry height="19.53" width="121.49" x="-12.240000000000006" y="393" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="カートに入れる" vertex="1">
+          <mxGeometry height="19.53" width="121.49" x="123.63999999999999" y="394" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;" value="以下同じ" vertex="1">
+          <mxGeometry height="30" width="60" x="20.869999999999997" y="256" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=10;" value="以下同じ" vertex="1">
+          <mxGeometry height="30" width="60" x="16.130000000000003" y="422" as="geometry" />
+        </mxCell>
+        <mxCell id="y6Xw1c55sstRIkJso27E-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="売り切れ" vertex="1">
+          <mxGeometry height="19.53" width="121.49" x="-77" y="178.73" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
