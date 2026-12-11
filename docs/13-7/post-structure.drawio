@@ -1,0 +1,56 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="ctQ9WtLOBW7lGuW0QUzZ">
+    <mxGraphModel dx="1180" dy="591" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_5G_J2ntjZxT_PRT3kK3-8" edge="1" parent="1" source="_5G_J2ntjZxT_PRT3kK3-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="_5G_J2ntjZxT_PRT3kK3-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_5G_J2ntjZxT_PRT3kK3-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="ルーティング" vertex="1">
+          <mxGeometry height="60" width="120" x="-168" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="_5G_J2ntjZxT_PRT3kK3-9" edge="1" parent="1" source="_5G_J2ntjZxT_PRT3kK3-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" target="_5G_J2ntjZxT_PRT3kK3-4">
+          <mxGeometry relative="1" x="-0.0777" as="geometry" />
+        </mxCell>
+        <mxCell id="_5G_J2ntjZxT_PRT3kK3-10" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="_5G_J2ntjZxT_PRT3kK3-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="124" y="201" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_5G_J2ntjZxT_PRT3kK3-15" edge="1" parent="1" source="_5G_J2ntjZxT_PRT3kK3-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="_5G_J2ntjZxT_PRT3kK3-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_5G_J2ntjZxT_PRT3kK3-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="コントローラー" vertex="1">
+          <mxGeometry height="60" width="120" x="2" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="_5G_J2ntjZxT_PRT3kK3-16" edge="1" parent="1" source="_5G_J2ntjZxT_PRT3kK3-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="_5G_J2ntjZxT_PRT3kK3-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_5G_J2ntjZxT_PRT3kK3-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="ビュー" vertex="1">
+          <mxGeometry height="60" width="120" x="194" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="_5G_J2ntjZxT_PRT3kK3-11" edge="1" parent="1" source="_5G_J2ntjZxT_PRT3kK3-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="_5G_J2ntjZxT_PRT3kK3-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_5G_J2ntjZxT_PRT3kK3-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="モデル" vertex="1">
+          <mxGeometry height="60" width="120" x="194" y="268" as="geometry" />
+        </mxCell>
+        <mxCell id="_5G_J2ntjZxT_PRT3kK3-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="データベース" vertex="1">
+          <mxGeometry height="60" width="120" x="385" y="267" as="geometry" />
+        </mxCell>
+        <mxCell id="_5G_J2ntjZxT_PRT3kK3-12" edge="1" parent="1" source="_5G_J2ntjZxT_PRT3kK3-4" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="_5G_J2ntjZxT_PRT3kK3-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_5G_J2ntjZxT_PRT3kK3-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="認可" vertex="1">
+          <mxGeometry height="60" width="120" x="194" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="_5G_J2ntjZxT_PRT3kK3-14" edge="1" parent="1" source="_5G_J2ntjZxT_PRT3kK3-13" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="254" y="267" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
