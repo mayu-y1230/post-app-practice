@@ -1,0 +1,82 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="QzrCsxw1EeSGsRzY1sv_">
+    <mxGraphModel dx="1180" dy="991" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="36" width="36" x="-121" y="391.5" as="geometry" />
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-6" edge="1" parent="1" source="-HUIL-66oRqxVpDN3ZDQ-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="-HUIL-66oRqxVpDN3ZDQ-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#000000;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="-117" y="-33" as="geometry" />
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-8" edge="1" parent="1" source="-HUIL-66oRqxVpDN3ZDQ-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="-HUIL-66oRqxVpDN3ZDQ-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-12" connectable="0" parent="-HUIL-66oRqxVpDN3ZDQ-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="店員が受け渡し済みにする" vertex="1">
+          <mxGeometry relative="1" x="-0.3282" as="geometry">
+            <mxPoint x="1" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-9" edge="1" parent="1" source="-HUIL-66oRqxVpDN3ZDQ-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="-HUIL-66oRqxVpDN3ZDQ-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-11" connectable="0" parent="-HUIL-66oRqxVpDN3ZDQ-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="お客さまが注文を取り消す" vertex="1">
+          <mxGeometry relative="1" x="-0.3281" y="-2" as="geometry">
+            <mxPoint x="40" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="受け取り前" vertex="1">
+          <mxGeometry height="60" width="120" x="-165" y="171" as="geometry" />
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-15" edge="1" parent="1" source="-HUIL-66oRqxVpDN3ZDQ-3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="-HUIL-66oRqxVpDN3ZDQ-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="受け渡し済み" vertex="1">
+          <mxGeometry height="60" width="120" x="-163" y="295" as="geometry" />
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-7" edge="1" parent="1" source="-HUIL-66oRqxVpDN3ZDQ-4" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="-HUIL-66oRqxVpDN3ZDQ-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-10" connectable="0" parent="-HUIL-66oRqxVpDN3ZDQ-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="支払いが済んだ知らせが届く" vertex="1">
+          <mxGeometry relative="1" x="-0.0444" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-20" edge="1" parent="1" source="-HUIL-66oRqxVpDN3ZDQ-4" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="-HUIL-66oRqxVpDN3ZDQ-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="243" y="107.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-21" connectable="0" parent="-HUIL-66oRqxVpDN3ZDQ-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="支払いが済まないまま終わる" vertex="1">
+          <mxGeometry relative="1" x="-0.1581" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="支払い待ち" vertex="1">
+          <mxGeometry height="60" width="120" x="-163" y="47" as="geometry" />
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="取り消し済み" vertex="1">
+          <mxGeometry height="60" width="120" x="240" y="111" as="geometry" />
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#000000;" value="" vertex="1">
+          <mxGeometry height="23" width="23" x="-114.5" y="398" as="geometry" />
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-17" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="36" width="36" x="282" y="267.5" as="geometry" />
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-18" edge="1" parent="1" source="-HUIL-66oRqxVpDN3ZDQ-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="-HUIL-66oRqxVpDN3ZDQ-17">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="231" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-HUIL-66oRqxVpDN3ZDQ-19" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#000000;" value="" vertex="1">
+          <mxGeometry height="23" width="23" x="288.5" y="274" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
