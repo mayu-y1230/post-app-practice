@@ -1,0 +1,184 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="IsR-O-kNDuvOGScA-EEn">
+    <mxGraphModel dx="1619" dy="1323" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-5" edge="1" parent="1" source="Vl0XDYo6H3r3Xx1nlsiE-1" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" x="0.0016" as="geometry">
+            <mxPoint x="-95.68224468455918" y="-227" as="sourcePoint" />
+            <mxPoint x="-90" y="627" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="ブラウザ" vertex="1">
+          <mxGeometry height="60" width="120" x="-150" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="PostController" vertex="1">
+          <mxGeometry height="60" width="120" x="53" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="Post" vertex="1">
+          <mxGeometry height="60" width="120" x="256" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="データベース" vertex="1">
+          <mxGeometry height="60" width="120" x="459" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-6" edge="1" parent="1" source="Vl0XDYo6H3r3Xx1nlsiE-2" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" x="0.0012" as="geometry">
+            <mxPoint x="107.56" y="-227" as="sourcePoint" />
+            <mxPoint x="113" y="633.25" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-7" edge="1" parent="1" source="Vl0XDYo6H3r3Xx1nlsiE-3" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" x="0.0012" as="geometry">
+            <mxPoint x="310.56" y="-229" as="sourcePoint" />
+            <mxPoint x="312.25" y="639.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-8" edge="1" parent="1" source="Vl0XDYo6H3r3Xx1nlsiE-4" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;orthogonal=1;">
+          <mxGeometry relative="1" x="0.0019" as="geometry">
+            <mxPoint x="515.56" y="-225" as="sourcePoint" />
+            <mxPoint x="513.81" y="653.56" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-26" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="-96.44" y="88.5" as="sourcePoint" />
+            <mxPoint x="106.56" y="86" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-27" connectable="0" parent="Vl0XDYo6H3r3Xx1nlsiE-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="idと更新内容&lt;div&gt;（タイトル・カテゴリ・本文）&lt;div&gt;を送る&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1818" y="3" as="geometry">
+            <mxPoint x="19" y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-28" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="108.56" y="129.5" as="sourcePoint" />
+            <mxPoint x="311.56" y="127" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-29" connectable="0" parent="Vl0XDYo6H3r3Xx1nlsiE-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="バリデーションにかけた更新内容で&lt;div&gt;書き換えるよう指示する&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1818" y="3" as="geometry">
+            <mxPoint x="19" y="-23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-30" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="314.56" y="177" as="sourcePoint" />
+            <mxPoint x="517.56" y="177" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-31" connectable="0" parent="Vl0XDYo6H3r3Xx1nlsiE-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="バリデーションにかけた更新内容で&lt;div&gt;書き換える&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1823" y="3" as="geometry">
+            <mxPoint x="19" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-32" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="312.56" y="518" as="sourcePoint" />
+            <mxPoint x="519.56" y="518" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-33" connectable="0" parent="Vl0XDYo6H3r3Xx1nlsiE-32" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="読んだ行を返す" vertex="1">
+          <mxGeometry relative="1" x="0.1111" y="-2" as="geometry">
+            <mxPoint x="-9" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-34" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="114" y="562" as="sourcePoint" />
+            <mxPoint x="310.69" y="562" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-35" connectable="0" parent="Vl0XDYo6H3r3Xx1nlsiE-34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;br&gt;&lt;div&gt;投稿一覧を返す&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1694" y="-2" as="geometry">
+            <mxPoint x="-9" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-36" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="114" y="421" as="sourcePoint" />
+            <mxPoint x="317" y="421" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-37" connectable="0" parent="Vl0XDYo6H3r3Xx1nlsiE-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="新しい順に投稿を取ってくるよう&lt;div&gt;指示する&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1823" y="3" as="geometry">
+            <mxPoint x="19" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-38" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="312" y="461" as="sourcePoint" />
+            <mxPoint x="515" y="461" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-39" connectable="0" parent="Vl0XDYo6H3r3Xx1nlsiE-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="投稿の行と、書いた人と&lt;div&gt;カテゴリを読む&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1823" y="3" as="geometry">
+            <mxPoint x="19" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-40" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-93" y="603" as="sourcePoint" />
+            <mxPoint x="114" y="603" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-41" connectable="0" parent="Vl0XDYo6H3r3Xx1nlsiE-40" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;br&gt;&lt;div&gt;投稿一覧画面を返す&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1111" y="-2" as="geometry">
+            <mxPoint x="-9" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-42" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="315" y="246" as="sourcePoint" />
+            <mxPoint x="522" y="246" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-43" connectable="0" parent="Vl0XDYo6H3r3Xx1nlsiE-42" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="書き換えられたことを返す" vertex="1">
+          <mxGeometry relative="1" x="0.1111" y="-2" as="geometry">
+            <mxPoint x="-9" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-44" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="109" y="289" as="sourcePoint" />
+            <mxPoint x="316" y="289" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-45" connectable="0" parent="Vl0XDYo6H3r3Xx1nlsiE-44" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="書き換えた投稿を返す" vertex="1">
+          <mxGeometry relative="1" x="0.1111" y="-2" as="geometry">
+            <mxPoint x="-9" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-46" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-95" y="322" as="sourcePoint" />
+            <mxPoint x="112" y="322" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-47" connectable="0" parent="Vl0XDYo6H3r3Xx1nlsiE-46" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="投稿一覧画面へ行くよう返す" vertex="1">
+          <mxGeometry relative="1" x="0.1111" y="-2" as="geometry">
+            <mxPoint x="-9" y="-19" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-48" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="-91" y="378" as="sourcePoint" />
+            <mxPoint x="112" y="378" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Vl0XDYo6H3r3Xx1nlsiE-49" connectable="0" parent="Vl0XDYo6H3r3Xx1nlsiE-48" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="投稿一覧を求める" vertex="1">
+          <mxGeometry relative="1" x="-0.1823" y="3" as="geometry">
+            <mxPoint x="19" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
