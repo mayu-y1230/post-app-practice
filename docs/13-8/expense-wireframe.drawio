@@ -1,0 +1,52 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="X77bSn8QIVD-gSizgAQw">
+    <mxGraphModel dx="1243" dy="1035" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wkyqnngdfKDtN07v8jz7-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="" vertex="1">
+          <mxGeometry height="395" width="321" x="-178" y="-270" as="geometry" />
+        </mxCell>
+        <mxCell id="wkyqnngdfKDtN07v8jz7-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="経費申請" vertex="1">
+          <mxGeometry height="34" width="289" x="-160" y="-256" as="geometry" />
+        </mxCell>
+        <mxCell id="wkyqnngdfKDtN07v8jz7-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="金額" vertex="1">
+          <mxGeometry height="16" width="50" x="-160" y="-180.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wkyqnngdfKDtN07v8jz7-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=right;" value="" vertex="1">
+          <mxGeometry height="16" width="167" x="-95" y="-180.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wkyqnngdfKDtN07v8jz7-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="使った日" vertex="1">
+          <mxGeometry height="16" width="50" x="-160" y="-203.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wkyqnngdfKDtN07v8jz7-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=right;" value="年　月　日" vertex="1">
+          <mxGeometry height="16" width="210" x="-95" y="-203.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wkyqnngdfKDtN07v8jz7-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="用途" vertex="1">
+          <mxGeometry height="16" width="50" x="-160" y="-116.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wkyqnngdfKDtN07v8jz7-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=right;" value="" vertex="1">
+          <mxGeometry height="16" width="210" x="-95" y="-115.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wkyqnngdfKDtN07v8jz7-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="費目" vertex="1">
+          <mxGeometry height="16" width="50" x="-160" y="-152.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wkyqnngdfKDtN07v8jz7-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=right;fontSize=11;" value="交通費／書籍代／会議費／その他" vertex="1">
+          <mxGeometry height="16" width="210" x="-95" y="-152.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wkyqnngdfKDtN07v8jz7-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="提出する" vertex="1">
+          <mxGeometry height="16" width="72" x="-97.5" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="wkyqnngdfKDtN07v8jz7-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="戻る" vertex="1">
+          <mxGeometry height="16" width="72" x="-9.5" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="wkyqnngdfKDtN07v8jz7-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="円" vertex="1">
+          <mxGeometry height="16" width="22" x="93" y="-180.5" as="geometry" />
+        </mxCell>
+        <mxCell id="wkyqnngdfKDtN07v8jz7-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=11;align=left;verticalAlign=top;" value="差し戻しの理由&lt;div&gt;（差し戻された申請を書き直すときだけ表示する）&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;費目が会議費に見えません。交通費として出しなおしてください。&lt;/div&gt;" vertex="1">
+          <mxGeometry height="92" width="274.5" x="-159.5" y="-83" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
