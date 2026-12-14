@@ -1,0 +1,156 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="8p0LuOSNXBPfAJoBQhkt">
+    <mxGraphModel dx="1108" dy="836" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="承認者" vertex="1">
+          <mxGeometry height="60" width="120" x="140" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="アプリ" vertex="1">
+          <mxGeometry height="60" width="120" x="338" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="データベース" vertex="1">
+          <mxGeometry height="60" width="120" x="536" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="申請者" vertex="1">
+          <mxGeometry height="60" width="120" x="734" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-5" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;edgeStyle=elbowEdgeStyle;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="Y7XvhxjOJ6wmHECD6l31-1" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.1108" as="geometry">
+            <mxPoint x="193.59" y="805.64" as="sourcePoint" />
+            <mxPoint x="208" y="296" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-6" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;edgeStyle=elbowEdgeStyle;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.1108" as="geometry">
+            <mxPoint x="391.12" y="809.35" as="sourcePoint" />
+            <mxPoint x="398" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-7" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;edgeStyle=elbowEdgeStyle;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="Y7XvhxjOJ6wmHECD6l31-3" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.1056" as="geometry">
+            <mxPoint x="599.77" y="814.28" as="sourcePoint" />
+            <mxPoint x="596" y="234" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-8" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;edgeStyle=elbowEdgeStyle;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="Y7XvhxjOJ6wmHECD6l31-4" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.103" as="geometry">
+            <mxPoint x="789.89" y="814.28" as="sourcePoint" />
+            <mxPoint x="794" y="234" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-10" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="199" y="292" as="sourcePoint" />
+            <mxPoint x="401.18" y="292" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-11" connectable="0" parent="Y7XvhxjOJ6wmHECD6l31-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="申請を差し戻すことと、&lt;div&gt;その理由を送る&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0591" y="1" as="geometry">
+            <mxPoint x="2" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-12" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="398" y="326" as="sourcePoint" />
+            <mxPoint x="600.1800000000001" y="326" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-13" connectable="0" parent="Y7XvhxjOJ6wmHECD6l31-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="その申請がまだ申請中かを読む" vertex="1">
+          <mxGeometry relative="1" x="-0.0591" y="1" as="geometry">
+            <mxPoint x="2" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-14" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="398" y="384" as="sourcePoint" />
+            <mxPoint x="600.1800000000001" y="384" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-15" connectable="0" parent="Y7XvhxjOJ6wmHECD6l31-14" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="申請の状態を返す" vertex="1">
+          <mxGeometry relative="1" x="-0.0591" y="1" as="geometry">
+            <mxPoint x="2" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-16" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="193" y="541" as="sourcePoint" />
+            <mxPoint x="395.18000000000006" y="541" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-17" connectable="0" parent="Y7XvhxjOJ6wmHECD6l31-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="差し戻したことを返す" vertex="1">
+          <mxGeometry relative="1" x="-0.0591" y="1" as="geometry">
+            <mxPoint x="2" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-18" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;startArrow=classic;startFill=1;endFill=0;edgeStyle=elbowEdgeStyle;elbow=vertical;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0123" as="geometry">
+            <mxPoint x="400.19" y="589" as="sourcePoint" />
+            <mxPoint x="791.1800000000001" y="589" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-19" connectable="0" parent="Y7XvhxjOJ6wmHECD6l31-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="申請一覧を開く" vertex="1">
+          <mxGeometry relative="1" x="0.4532" y="1" as="geometry">
+            <mxPoint x="-90" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-20" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="396" y="643" as="sourcePoint" />
+            <mxPoint x="598.1800000000001" y="643" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-21" connectable="0" parent="Y7XvhxjOJ6wmHECD6l31-20" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="その社員の申請一覧を読む" vertex="1">
+          <mxGeometry relative="1" x="-0.0591" y="1" as="geometry">
+            <mxPoint x="2" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-22" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="392" y="690" as="sourcePoint" />
+            <mxPoint x="594.1800000000001" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-23" connectable="0" parent="Y7XvhxjOJ6wmHECD6l31-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="申請一覧を返す" vertex="1">
+          <mxGeometry relative="1" x="-0.0591" y="1" as="geometry">
+            <mxPoint x="2" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-24" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;elbow=vertical;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0139" as="geometry">
+            <mxPoint x="395" y="743" as="sourcePoint" />
+            <mxPoint x="792.26" y="740.95" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-25" connectable="0" parent="Y7XvhxjOJ6wmHECD6l31-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="差し戻されたことと、その理由を返す" vertex="1">
+          <mxGeometry relative="1" x="-0.0463" y="1" as="geometry">
+            <mxPoint x="2" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-26" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="399" y="441" as="sourcePoint" />
+            <mxPoint x="601.1800000000001" y="441" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-27" connectable="0" parent="Y7XvhxjOJ6wmHECD6l31-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="状態と差し戻しの理由を書き換える" vertex="1">
+          <mxGeometry relative="1" x="-0.0591" y="1" as="geometry">
+            <mxPoint x="2" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-28" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;startArrow=classic;startFill=1;endFill=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="399" y="499" as="sourcePoint" />
+            <mxPoint x="601.1800000000001" y="499" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y7XvhxjOJ6wmHECD6l31-29" connectable="0" parent="Y7XvhxjOJ6wmHECD6l31-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="書き換えらたことを返す" vertex="1">
+          <mxGeometry relative="1" x="-0.0591" y="1" as="geometry">
+            <mxPoint x="2" y="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

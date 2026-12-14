@@ -1,0 +1,38 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ページ-1" id="vzC0Kr5v1OWqS99GSZjo">
+    <mxGraphModel dx="809" dy="610" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JfJdB4-2r4n8gZd25Yyu-3" edge="1" parent="1" style="curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=ERzeroToMany;endFill=0;startArrow=ERmandOne;startFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="186" y="67" as="sourcePoint" />
+            <mxPoint x="186" y="347" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JfJdB4-2r4n8gZd25Yyu-5" connectable="0" parent="JfJdB4-2r4n8gZd25Yyu-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1人の社員は&lt;div&gt;複数の申請を出す&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.1571" y="2" as="geometry">
+            <mxPoint x="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JfJdB4-2r4n8gZd25Yyu-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1;fontSize=13;" value="users" vertex="1">
+          <mxGeometry height="60" width="208" x="140" y="7" as="geometry" />
+        </mxCell>
+        <mxCell id="JfJdB4-2r4n8gZd25Yyu-4" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=ERzeroToOne;endFill=0;startArrow=ERzeroToMany;startFill=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="310" y="347" as="sourcePoint" />
+            <mxPoint x="310" y="67" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JfJdB4-2r4n8gZd25Yyu-6" connectable="0" parent="JfJdB4-2r4n8gZd25Yyu-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="1人の承認者は&lt;div&gt;複数の申請を判断する&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1286" y="1" as="geometry">
+            <mxPoint x="1" y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JfJdB4-2r4n8gZd25Yyu-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="expenses" vertex="1">
+          <mxGeometry height="60" width="208" x="140" y="347" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
