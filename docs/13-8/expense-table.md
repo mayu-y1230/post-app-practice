@@ -22,7 +22,7 @@
 | amount        | INT                                           | NOT NULL                    | 金額（円）                   |
 | category      | ENUM('transport', 'book', 'meeting', 'other') | NOT NULL                    | 費目（円）                   |
 | purpose       | VARCHAR(100)                                  | NOT NULL                    | 用途                         |
-| status        | ENUM('applied', 'approved', 'rejected')       | NOT NULL                    | 申請の状態                   |
+| status        | ENUM('applied', 'approved', 'rejected')       | NOT NULL, DEFAULT 'applied' | 申請の状態                   |
 | reject_reason | VARCHAR(200)                                  | -                           | 差し戻したときの理由         |
 | approver_id   | BIGINT                                        | FOREIGN KEY                 | 承認または差し戻しをした社員 |
 | decided_at    | DATETIME                                      | -                           | 承認または差し戻しをした日時 |
