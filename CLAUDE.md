@@ -22,7 +22,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ./vendor/bin/sail npm run dev                # Vite の開発サーバーを起動する
 ```
 
-テストは SQLite ではなく、`testing` という別の MySQL データベースに対して実行されます（`phpunit.xml` で設定）。今のところ、テストは初期状態のサンプルしかありません。
+テストは SQLite ではなく、`testing` という別の MySQL データベースに対して実行されます（`phpunit.xml` で設定）。テストは、初期状態のサンプル（`ExampleTest`）と、本文の 140 字上限を確かめる `tests/Feature/PostContentLimitTest.php` があります。後者は `RefreshDatabase` を使うので、実行のたびに `testing` データベースを作り直します（開発用のデータには触りません）。
 
 `sail up` の直後に `migrate` で「Connection refused」が出たら、MySQL の起動が終わっていないだけです。少し待ってからもう一度実行してください。
 
