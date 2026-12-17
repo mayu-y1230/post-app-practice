@@ -28,6 +28,8 @@
         .btn-secondary:hover { background: #F7F8F9; }
         .btn:focus-visible { outline: 2px solid #E8792B; outline-offset: 2px; }
         .error { color: #D6402C; font-size: 0.83rem; margin-top: 0.3rem; }
+        .counter { color: #5B6570; font-size: 0.8rem; margin-top: 0.3rem; text-align: right; font-variant-numeric: tabular-nums; }
+        .counter.over { color: #D6402C; font-weight: 700; }
     </style>
 </head>
 <body>
@@ -67,6 +69,13 @@
                 <div class="form-group">
                     <label for="content">本文</label>
                     <textarea id="content" name="content" required>{{ old('content', $post->content) }}</textarea>
+                    @php
+                        // サーバー側の数え方（改行は1字）に合わせて、初期表示の残り字数を出す
+                        $limit = 140;
+                        $current = old('content', $post->content);
+                        $remaining = $limit - mb_strlen(str_replace("\r\n", "\n", $current));
+                    @endphp
+                    <p id="content-counter" class="counter {{ $remaining < 0 ? 'over' : '' }}" aria-live="polite">残り {{ $remaining }} 字</p>
                     @error('content')
                         <p class="error">{{ $message }}</p>
                     @enderror
@@ -79,5 +88,24 @@
             </form>
         </main>
     </div>
+
+    <script>
+        // 入力のたびに残り字数を更新する（上限を超えたら赤くする。入力は止めず、保存はサーバー側で止める）
+        (function () {
+            var limit = {{ $limit }};
+            var textarea = document.getElementById('content');
+            var counter = document.getElementById('content-counter');
+
+            function update() {
+                // [...value] で数えると、絵文字などもサーバー側（mb_strlen）と同じ 1 字になる
+                var remaining = limit - [...textarea.value].length;
+                counter.textContent = '残り ' + remaining + ' 字';
+                counter.classList.toggle('over', remaining < 0);
+            }
+
+            textarea.addEventListener('input', update);
+            update();
+        })();
+    </script>
 </body>
 </html>

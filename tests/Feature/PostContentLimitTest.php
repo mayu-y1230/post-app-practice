@@ -84,6 +84,26 @@ class PostContentLimitTest extends TestCase
         ]);
     }
 
+    public function test_編集画面に残り字数が出る(): void
+    {
+        // 元の本文は「元の本文」の4字なので、残りは 136 字
+        $this->actingAs($this->user)
+            ->get(route('posts.edit', $this->post))
+            ->assertOk()
+            ->assertSee('残り 136 字');
+    }
+
+    public function test_上限を超えて戻ってきた編集画面は赤い負の残り字数になる(): void
+    {
+        $this->update(str_repeat('あ', 143));
+
+        $this->actingAs($this->user)
+            ->withSession(['_old_input' => ['content' => str_repeat('あ', 143)]])
+            ->get(route('posts.edit', $this->post))
+            ->assertSee('残り -3 字')
+            ->assertSee('counter over', false);
+    }
+
     public function test_他人の投稿は更新できない(): void
     {
         $other = User::factory()->create();
