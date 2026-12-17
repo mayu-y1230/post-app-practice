@@ -31,7 +31,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## アーキテクチャ
 
 - **認証は Fortify を使い、画面だけ自前の Blade で用意しています。** `routes/web.php` に認証のコントローラーやルートはありません。ログイン・登録・ログアウトのルートは Fortify が登録します。`FortifyServiceProvider` が `app/Actions/Fortify/*` のアクションをつなぎ、ログイン・登録画面を `resources/views/auth/*.blade.php` に向けています。ログイン後は `/posts` に移ります（`config/fortify.php` の `home` と `RouteServiceProvider::HOME`）。
-- **投稿**: `/posts` のルートはすべて `auth` ミドルウェアのグループ内にあり、`PostController` が処理します（index・edit・update・destroy のみで、作成と詳細表示はまだありません）。入力チェックはコントローラーの中に直接書いています（FormRequest クラスは使っていません）。
+- **投稿**: `/posts` のルートはすべて `auth` ミドルウェアのグループ内にあり、`PostController` が処理します（index・edit・update・destroy のみで、作成と詳細表示はまだありません）。入力チェックはコントローラーの中に直接書いています（FormRequest クラスは使っていません）。本文は 140 字までで、編集画面には残り字数が出ます。
 - **認可**: `PostPolicy`（投稿者本人だけが `update`・`delete` できる）は Laravel のポリシー自動検出で読み込まれます。`AuthServiceProvider::$policies` が空なのは意図どおりです。コントローラーが `$this->authorize(...)` を呼ぶので、本人以外は 403 になります。画面側でも、自分の投稿でなければ編集・削除ボタンを出しません。
 - **データ構造**: `users` 1–N `posts` N–1 `categories`。`posts.user_id` はユーザー削除時に投稿も消えます（cascade）。`posts.category_id` にはその設定がありません。
 
