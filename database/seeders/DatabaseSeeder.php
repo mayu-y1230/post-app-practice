@@ -68,14 +68,15 @@ class DatabaseSeeder extends Seeder
 
         $created = [];
         foreach ($posts as [$user, $category, $title, $content, $hoursAgo]) {
-            $created[] = Post::create([
+            // created_at / updated_at は $fillable にないので、unguarded で書き込む
+            $created[] = Post::unguarded(fn () => Post::create([
                 'user_id' => $user->id,
                 'category_id' => $category->id,
                 'title' => $title,
                 'content' => $content,
                 'created_at' => now()->subHours($hoursAgo),
                 'updated_at' => now()->subHours($hoursAgo),
-            ]);
+            ]));
         }
 
         // リプライ（ポストの順番は上の $posts と同じ。1 = 「はじめまして」、2 = 「マイグレーションの向き」…）
@@ -90,13 +91,13 @@ class DatabaseSeeder extends Seeder
         ];
 
         foreach ($replies as [$index, $user, $content, $hoursAgo]) {
-            Reply::create([
+            Reply::unguarded(fn () => Reply::create([
                 'post_id' => $created[$index]->id,
                 'user_id' => $user->id,
                 'content' => $content,
                 'created_at' => now()->subHours($hoursAgo),
                 'updated_at' => now()->subHours($hoursAgo),
-            ]);
+            ]));
         }
     }
 }
