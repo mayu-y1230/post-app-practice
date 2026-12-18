@@ -4,6 +4,7 @@ namespace Database\Seeders;
 
 use App\Models\Category;
 use App\Models\Post;
+use App\Models\Reply;
 use App\Models\User;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\Hash;
@@ -65,15 +66,38 @@ class DatabaseSeeder extends Seeder
             [$sota, $etc, '休憩宣言', '2時間集中したのでアイス食べます。溶ける前に食べ切るまでが休憩です。', 1],
         ];
 
+        $created = [];
         foreach ($posts as [$user, $category, $title, $content, $hoursAgo]) {
-            Post::create([
+            // created_at / updated_at は $fillable にないので、unguarded で書き込む
+            $created[] = Post::unguarded(fn () => Post::create([
                 'user_id' => $user->id,
                 'category_id' => $category->id,
                 'title' => $title,
                 'content' => $content,
                 'created_at' => now()->subHours($hoursAgo),
                 'updated_at' => now()->subHours($hoursAgo),
-            ]);
+            ]));
+        }
+
+        // リプライ（ポストの順番は上の $posts と同じ。1 = 「はじめまして」、2 = 「マイグレーションの向き」…）
+        $replies = [
+            [0, $daichi, 'ようこそ！これからの投稿を楽しみにしています。', 190],
+            [0, $mio, 'はじめまして、よろしくお願いします。', 185],
+            [1, $haruka, 'わかる。戻せると思うだけで気持ちが軽くなりますよね。', 180],
+            [3, $kento, 'with() を足したら一気に速くなって、私も拍子抜けしました。', 160],
+            [5, $daichi, '画面が増えてきたら分ける、で十分だと思います。', 135],
+            [5, $sota, '私も最初はコントローラーに書いていました。', 130],
+            [13, $haruka, '読みやすいの、同意です。', 60],
+        ];
+
+        foreach ($replies as [$index, $user, $content, $hoursAgo]) {
+            Reply::unguarded(fn () => Reply::create([
+                'post_id' => $created[$index]->id,
+                'user_id' => $user->id,
+                'content' => $content,
+                'created_at' => now()->subHours($hoursAgo),
+                'updated_at' => now()->subHours($hoursAgo),
+            ]));
         }
     }
 }
