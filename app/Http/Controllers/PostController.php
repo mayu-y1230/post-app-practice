@@ -2,12 +2,15 @@
 
 namespace App\Http\Controllers;
 
+use App\Http\Controllers\Concerns\ValidatesContent;
 use App\Models\Category;
 use App\Models\Post;
 use Illuminate\Http\Request;
 
 class PostController extends Controller
 {
+    use ValidatesContent;
+
     public function index()
     {
         $posts = Post::with(['user', 'category'])->latest()->get();
@@ -37,19 +40,13 @@ class PostController extends Controller
     {
         $this->authorize('update', $post);
 
-        // ブラウザは送信時に改行を \r\n（2字）にするので、画面の文字数（改行1字）と合わせる
-        if (is_string($request->input('content'))) {
-            $request->merge(['content' => str_replace("\r\n", "\n", $request->input('content'))]);
-        }
+        $this->normalizeContent($request);
 
         $validated = $request->validate([
             'title' => 'required|string|max:255',
-            'content' => 'required|string|max:140',
             'category_id' => 'required|exists:categories,id',
-        ], [
-            'content.required' => '本文を入力してください。',
-            'content.max' => '本文は140文字以内で入力してください。',
-        ]);
+            ...$this->contentRules(),
+        ], $this->contentMessages());
 
         $post->update($validated);
 

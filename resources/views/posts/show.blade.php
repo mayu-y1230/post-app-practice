@@ -63,39 +63,10 @@
             <div class="page-title">ポスト</div>
         </header>
 
-        @php
-            // アイコンの色は登録した名前から決まる（crc32 % 18）。タイムラインと同じ
-            $grad = [
-                ['#5B8DEF', '#3F5FD0'],
-                ['#E8A23D', '#C97F1B'],
-                ['#34B58B', '#1E8A6E'],
-                ['#E05252', '#B93245'],
-                ['#8E6AE0', '#6748BE'],
-                ['#3FB0C9', '#2884A5'],
-                ['#F2865C', '#DB5A34'],
-                ['#6D7BE0', '#4A55C2'],
-                ['#8FAE3E', '#6C8A26'],
-                ['#31B183', '#188064'],
-                ['#7C93B5', '#56718F'],
-                ['#F7A934', '#E8721F'],
-                ['#EF6A6A', '#CE3A50'],
-                ['#9B6CE8', '#6E48C9'],
-                ['#E45FA3', '#C13A85'],
-                ['#B58A5C', '#8F653A'],
-                ['#55A8E2', '#3380BC'],
-                ['#4E9E8E', '#2F7A6B'],
-            ];
-            $topicTone = [
-                'お知らせ' => ['#FFF3DC', '#8A5714'],
-                '技術メモ' => ['#E8F1FD', '#2F5AA8'],
-                '雑記' => ['#F0F1F3', '#57606A'],
-            ];
-        @endphp
-
         <main>
             @php
-                [$g1, $g2] = $grad[crc32($post->user->name) % count($grad)];
-                [$tBg, $tFg] = $topicTone[$post->category->name] ?? ['#F0F1F3', '#57606A'];
+                [$g1, $g2] = \App\Support\Palette::avatar($post->user->name);
+                [$tBg, $tFg] = \App\Support\Palette::topic($post->category->name);
             @endphp
             <article class="post main">
                 <div class="avatar" style="background: linear-gradient(135deg, {{ $g1 }}, {{ $g2 }});">{{ mb_substr($post->user->name, 0, 1) }}</div>
@@ -125,7 +96,7 @@
             <div class="section-title">リプライ（{{ $replies->count() }}）</div>
             @forelse ($replies as $reply)
                 @php
-                    [$g1, $g2] = $grad[crc32($reply->user->name) % count($grad)];
+                    [$g1, $g2] = \App\Support\Palette::avatar($reply->user->name);
                 @endphp
                 <article class="post">
                     <div class="avatar" style="background: linear-gradient(135deg, {{ $g1 }}, {{ $g2 }});">{{ mb_substr($reply->user->name, 0, 1) }}</div>
